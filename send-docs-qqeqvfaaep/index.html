@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Send Your Documents | Insure With Sunny</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="/images/logo-icon.png" type="image/png">
+  <style>
+    .upload-wrap{padding:56px 0 72px}
+    .upload-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:48px;align-items:start}
+    .upload-steps{list-style:none;padding:0;margin:24px 0}
+    .upload-steps li{display:flex;gap:14px;margin-bottom:18px;color:#d7e5f2}
+    .upload-steps .num{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--navy-deep);font-weight:800;display:flex;align-items:center;justify-content:center}
+    .upload-note{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:18px 20px}
+    .upload-note p{margin-bottom:8px;font-size:.95rem}
+    .upload-note p:last-child{margin-bottom:0}
+    .dropzone{border:2px dashed var(--blue);border-radius:12px;background:var(--blue-soft);padding:28px 20px;text-align:center;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+    .dropzone:hover,.dropzone.dragging{background:#d9eaf8;border-color:var(--blue-dark)}
+    .dropzone strong{display:block;color:var(--navy);font-size:1.05rem;margin-bottom:4px}
+    .dropzone span{color:var(--muted);font-size:.9rem}
+    .file-list{list-style:none;padding:0;margin:14px 0 0}
+    .file-list li{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;font-size:.92rem}
+    .file-list .fname{flex:1;word-break:break-all;color:var(--ink);font-weight:600}
+    .file-list .fsize{color:var(--muted);white-space:nowrap}
+    .file-list button{background:none;border:0;color:#a50e0e;font-weight:800;cursor:pointer;font-size:1rem;padding:2px 6px}
+    .size-meter{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:12px}
+    .size-meter div{height:100%;width:0;background:var(--blue);border-radius:99px;transition:width .2s ease}
+    .size-label{font-size:.85rem;color:var(--muted);margin-top:6px}
+    .consent{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;color:var(--ink)}
+    .consent input{width:auto;margin-top:4px;flex-shrink:0}
+    .hp-field{position:absolute;left:-9999px;top:-9999px;height:0;overflow:hidden}
+    .upload-status{display:none;margin-top:16px;padding:14px 16px;border-radius:10px;font-size:.95rem}
+    .upload-status.ok{display:block;background:#e6f4ea;color:#1a5c2e;border:1px solid #b7e0c3}
+    .upload-status.err{display:block;background:#fce8e6;color:#a50e0e;border:1px solid #f5c6c2}
+    .upload-status.busy{display:block;background:var(--blue-soft);color:var(--navy);border:1px solid #bfd9f0}
+    .simple-footer{background:var(--navy-deep);color:#a9bdcf;padding:28px 0;font-size:.88rem}
+    .simple-footer .container{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+    .simple-footer a{color:#d7e5f2}
+    @media(max-width:960px){.upload-grid{grid-template-columns:1fr;gap:32px}.upload-wrap{padding:40px 0 56px}}
+  </style>
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left">
+      <span><a href="tel:+14166065979">416-606-5979</a></span>
+      <span><a href="mailto:quotes@insurewithsunny.ca">quotes@insurewithsunny.ca</a></span>
+    </div>
+    <div class="tb-right">Licensed RIBO Broker • Aaxel Insurance Brokers Ltd.</div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="Insure With Sunny home">
+      <span class="brand-logo" role="img" aria-label="Insure With Sunny logo"></span>
+      <span>Insure With Sunny<small>SUNNY GREWAL • RIBO BROKER</small></span>
+    </a>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="tel:+14166065979">Call 416-606-5979</a>
+    </div>
+  </div>
+</header>
+<main>
+<div class="page-hero">
+  <div class="container">
+    <h1>Send Sunny your documents</h1>
+    <p>Use this page to send policies, renewals, licences, ownerships, photos and other files Sunny asked for. No account or sign-in needed.</p>
+  </div>
+</div>
+
+<section class="section-dark upload-wrap">
+  <div class="container upload-grid">
+    <div>
+      <span class="eyebrow">How it works</span>
+      <h2>Three quick steps</h2>
+      <ol class="upload-steps">
+        <li><span class="num">1</span><span>Add your name and contact details so Sunny knows whose files these are.</span></li>
+        <li><span class="num">2</span><span>Attach your documents or photos. On your phone, you can take a photo or pick files you already have.</span></li>
+        <li><span class="num">3</span><span>Press send and keep this page open until you see the confirmation. You will also get a confirmation email listing what was received.</span></li>
+      </ol>
+      <div class="upload-note">
+        <p><strong style="color:#fff">Where your files go</strong></p>
+        <p>Your files are sent over an encrypted connection directly to Sunny Grewal at Insure With Sunny / Aaxel Insurance Brokers. This page is not linked from the website menu or listed in search engines, and other clients cannot see anything you send.</p>
+        <p>Please only send documents Sunny asked you for. If something is urgent, call or text <a href="tel:+14166065979">416-606-5979</a> after sending.</p>
+      </div>
+    </div>
+
+    <div>
+      <form class="quote-form" id="uploadForm" novalidate>
+        <h3 style="margin-bottom:6px">Your documents</h3>
+        <p style="font-size:.92rem;margin-bottom:20px">Up to 10 files, 20 MB in total. PDF, photos (JPG, PNG, HEIC), Word and Excel files are accepted. Large photos are resized automatically before sending.</p>
+
+        <div class="form-row">
+          <div class="form-group"><label for="uName">Full name</label><input id="uName" name="name" required autocomplete="name" placeholder="Jane Smith"></div>
+          <div class="form-group"><label for="uPhone">Phone (optional)</label><input id="uPhone" name="phone" type="tel" autocomplete="tel" placeholder="416-606-5979"></div>
+        </div>
+        <div class="form-group"><label for="uEmail">Email</label><input id="uEmail" name="email" type="email" required autocomplete="email" placeholder="you@example.com"></div>
+        <div class="form-group"><label for="uType">What are you sending?</label>
+          <select id="uType" name="type">
+            <option>Current policy or renewal</option>
+            <option>Driver's licence</option>
+            <option>Vehicle ownership</option>
+            <option>Void cheque or banking details</option>
+            <option>Claims history or loss runs</option>
+            <option>Business documents</option>
+            <option>Photos</option>
+            <option>Other documents Sunny asked for</option>
+          </select>
+        </div>
+        <div class="form-group"><label for="uNote">Note for Sunny (optional)</label><textarea id="uNote" name="note" rows="3" placeholder="Anything Sunny should know about these files?"></textarea></div>
+
+        <div class="form-group">
+          <label for="uFiles">Attach your files</label>
+          <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="Attach files">
+            <strong>Tap here to attach files</strong>
+            <span>or drag and drop them here on a computer</span>
+          </div>
+          <input id="uFiles" type="file" multiple hidden
+                 accept=".pdf,.jpg,.jpeg,.png,.heic,.heif,.webp,.doc,.docx,.xls,.xlsx,.csv,.txt">
+          <ul class="file-list" id="fileList"></ul>
+          <div class="size-meter" id="sizeMeter" hidden><div id="sizeBar"></div></div>
+          <p class="size-label" id="sizeLabel"></p>
+        </div>
+
+        <div class="hp-field" aria-hidden="true">
+          <label>Company website<input id="uHoney" type="text" tabindex="-1" autocomplete="off"></label>
+        </div>
+
+        <div class="form-group">
+          <label class="consent"><input id="uConsent" type="checkbox" required>
+          <span>I confirm these are my documents, or I have permission to send them to Sunny Grewal for insurance purposes.</span></label>
+        </div>
+
+        <button class="btn btn-primary" type="submit" id="sendBtn" style="width:100%">Send documents to Sunny</button>
+        <div class="upload-status" id="uploadStatus" role="status" aria-live="polite"></div>
+        <p style="font-size:.85rem;margin-top:14px;margin-bottom:0">Trouble sending? Email the files to <a href="mailto:quotes@insurewithsunny.ca">quotes@insurewithsunny.ca</a> or call <a href="tel:+14166065979">416-606-5979</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="simple-footer">
+  <div class="container">
+    <span>© <span id="year">2026</span> Insure With Sunny • Sunny Grewal, RIBO Licensed Broker • Aaxel Insurance Brokers Ltd.</span>
+    <span><a href="tel:+14166065979">416-606-5979</a> • <a href="mailto:quotes@insurewithsunny.ca">quotes@insurewithsunny.ca</a></span>
+  </div>
+</footer>
+<script>
+(function(){
+  'use strict';
+  /* Set at deploy time. The page refuses to send while these are placeholders,
+     so a preview copy can never silently lose a client's documents. */
+  var UPLOAD_ENDPOINT = 'https://script.google.com/macros/s/AKfycbzcKAfolZZL0h7lqMM5xUlZv_EiFZBdAccR7j8RNmYKXv9OIo8BWTM0vkvkxHBzbR_v/exec';
+  var UPLOAD_KEY = 'e7afa8e467b4ff749bc71c9453f0ce35';
+
+  var MAX_FILES = 10;
+  var MAX_FILE_BYTES = 10 * 1024 * 1024;
+  var MAX_TOTAL_BYTES = 20 * 1024 * 1024;
+  var ALLOWED = ['pdf','jpg','jpeg','png','heic','heif','webp','doc','docx','xls','xlsx','csv','txt'];
+  var loadedAt = Date.now();
+  var chosen = [];
+
+  var form = document.getElementById('uploadForm');
+  var input = document.getElementById('uFiles');
+  var dropzone = document.getElementById('dropzone');
+  var listEl = document.getElementById('fileList');
+  var meter = document.getElementById('sizeMeter');
+  var bar = document.getElementById('sizeBar');
+  var sizeLabel = document.getElementById('sizeLabel');
+  var statusEl = document.getElementById('uploadStatus');
+  var btn = document.getElementById('sendBtn');
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function extOf(name){ var p = String(name).split('.'); return p.length > 1 ? p.pop().toLowerCase() : ''; }
+  function fmtSize(bytes){
+    if (bytes < 1024) return bytes + ' B';
+    if (bytes < 1024 * 1024) return Math.round(bytes / 1024) + ' KB';
+    return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+  }
+  function totalBytes(){ return chosen.reduce(function(s, f){ return s + f.size; }, 0); }
+  function showStatus(msg, kind){
+    statusEl.textContent = msg;
+    statusEl.className = 'upload-status ' + kind;
+  }
+  function clearStatus(){ statusEl.textContent = ''; statusEl.className = 'upload-status'; }
+
+  function render(){
+    listEl.innerHTML = '';
+    chosen.forEach(function(f, i){
+      var li = document.createElement('li');
+      var name = document.createElement('span'); name.className = 'fname'; name.textContent = f.name;
+      var size = document.createElement('span'); size.className = 'fsize'; size.textContent = fmtSize(f.size);
+      var rm = document.createElement('button'); rm.type = 'button'; rm.textContent = '✕';
+      rm.setAttribute('aria-label', 'Remove ' + f.name);
+      rm.addEventListener('click', function(){ chosen.splice(i, 1); render(); });
+      li.appendChild(name); li.appendChild(size); li.appendChild(rm);
+      listEl.appendChild(li);
+    });
+    var total = totalBytes();
+    meter.hidden = !chosen.length;
+    bar.style.width = Math.min(100, Math.round(total / MAX_TOTAL_BYTES * 100)) + '%';
+    bar.style.background = total > MAX_TOTAL_BYTES ? '#a50e0e' : '';
+    sizeLabel.textContent = chosen.length
+      ? chosen.length + (chosen.length === 1 ? ' file' : ' files') + ' • ' + fmtSize(total) + ' of 20 MB'
+      : '';
+  }
+
+  function addFiles(fileList){
+    clearStatus();
+    var incoming = Array.prototype.slice.call(fileList || []);
+    for (var i = 0; i < incoming.length; i++) {
+      var f = incoming[i];
+      if (chosen.length >= MAX_FILES) { showStatus('You can send up to ' + MAX_FILES + ' files at a time. Please send the rest in a second submission.', 'err'); break; }
+      if (ALLOWED.indexOf(extOf(f.name)) === -1) { showStatus('"' + f.name + '" is not a file type this page accepts. Please send a PDF, photo, Word or Excel file.', 'err'); continue; }
+      if (f.size === 0) { showStatus('"' + f.name + '" looks empty. Please check the file and try again.', 'err'); continue; }
+      var isPhoto = /^image\/(jpeg|png|webp)$/.test(f.type || '');
+      if (f.size > MAX_FILE_BYTES && !(isPhoto && f.size <= 25 * 1024 * 1024)) { showStatus('"' + f.name + '" is ' + fmtSize(f.size) + '. Each file must be 10 MB or less. Please send a smaller copy, or email it to quotes@insurewithsunny.ca.', 'err'); continue; }
+      var duplicate = chosen.some(function(c){ return c.name === f.name && c.size === f.size; });
+      if (!duplicate) chosen.push(f);
+    }
+    render();
+  }
+
+  dropzone.addEventListener('click', function(){ input.click(); });
+  dropzone.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); input.click(); } });
+  input.addEventListener('change', function(){ addFiles(input.files); input.value = ''; });
+  ['dragenter','dragover'].forEach(function(ev){
+    dropzone.addEventListener(ev, function(e){ e.preventDefault(); dropzone.classList.add('dragging'); });
+  });
+  ['dragleave','drop'].forEach(function(ev){
+    dropzone.addEventListener(ev, function(e){ e.preventDefault(); dropzone.classList.remove('dragging'); });
+  });
+  dropzone.addEventListener('drop', function(e){ addFiles(e.dataTransfer.files); });
+
+  /* Shrink large camera photos so a handful of them fit the 20 MB total.
+     Anything that cannot be decoded here (for example HEIC in some
+     browsers) is sent exactly as chosen. */
+  function maybeShrink(file){
+    var type = file.type || '';
+    if (!/^image\/(jpeg|png|webp)$/.test(type) || file.size < 1.5 * 1024 * 1024) {
+      return Promise.resolve(file);
+    }
+    return new Promise(function(resolve){
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function(){
+        try {
+          var maxSide = 2200;
+          var scale = Math.min(1, maxSide / Math.max(img.naturalWidth, img.naturalHeight));
+          var canvas = document.createElement('canvas');
+          canvas.width = Math.round(img.naturalWidth * scale);
+          canvas.height = Math.round(img.naturalHeight * scale);
+          canvas.getContext('2d').drawImage(img, 0, 0, canvas.width, canvas.height);
+          canvas.toBlob(function(blob){
+            URL.revokeObjectURL(url);
+            if (blob && blob.size < file.size) {
+              var name = file.name.replace(/\.[^.]+$/, '') + '.jpg';
+              resolve(new File([blob], name, { type: 'image/jpeg' }));
+            } else { resolve(file); }
+          }, 'image/jpeg', 0.85);
+        } catch (err) { URL.revokeObjectURL(url); resolve(file); }
+      };
+      img.onerror = function(){ URL.revokeObjectURL(url); resolve(file); };
+      img.src = url;
+    });
+  }
+
+  function readAsBase64(file){
+    return new Promise(function(resolve, reject){
+      var r = new FileReader();
+      r.onload = function(){ resolve(String(r.result).split(',')[1] || ''); };
+      r.onerror = function(){ reject(new Error('read')); };
+      r.readAsDataURL(file);
+    });
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    clearStatus();
+    var name = document.getElementById('uName').value.trim();
+    var email = document.getElementById('uEmail').value.trim();
+    var phone = document.getElementById('uPhone').value.trim();
+    var type = document.getElementById('uType').value;
+    var note = document.getElementById('uNote').value.trim();
+    var consent = document.getElementById('uConsent').checked;
+
+    if (!name) { showStatus('Please add your full name so Sunny knows whose files these are.', 'err'); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showStatus('Please add a valid email address. Your confirmation email goes there.', 'err'); return; }
+    if (!chosen.length) { showStatus('Please attach at least one file before sending.', 'err'); return; }
+    if (!consent) { showStatus('Please tick the confirmation box before sending.', 'err'); return; }
+    if (UPLOAD_ENDPOINT.indexOf('__') === 0) {
+      showStatus('This upload page is not live yet. Please email your files to quotes@insurewithsunny.ca or call 416-606-5979.', 'err');
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Preparing your files...';
+    showStatus('Preparing your files. Please keep this page open.', 'busy');
+
+    Promise.all(chosen.map(maybeShrink)).then(function(files){
+      var total = files.reduce(function(s, f){ return s + f.size; }, 0);
+      if (total > MAX_TOTAL_BYTES) {
+        throw new Error('too-big');
+      }
+      btn.textContent = 'Sending...';
+      showStatus('Sending ' + files.length + (files.length === 1 ? ' file' : ' files') + ' (' + fmtSize(total) + '). This can take a minute on a slow connection. Please keep this page open.', 'busy');
+      var payloadFiles = [];
+      var chain = Promise.resolve();
+      files.forEach(function(f){
+        chain = chain.then(function(){
+          return readAsBase64(f).then(function(data){
+            payloadFiles.push({ name: f.name, type: f.type || '', size: f.size, data: data });
+          });
+        });
+      });
+      return chain.then(function(){
+        return fetch(UPLOAD_ENDPOINT, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({
+            key: UPLOAD_KEY,
+            name: name,
+            email: email,
+            phone: phone,
+            type: type,
+            note: note,
+            honeypot: document.getElementById('uHoney').value,
+            elapsedMs: Date.now() - loadedAt,
+            files: payloadFiles
+          })
+        });
+      }).then(function(){ return files.length; });
+    }).then(function(count){
+      form.reset();
+      chosen = [];
+      render();
+      btn.textContent = 'Send documents to Sunny';
+      btn.disabled = false;
+      showStatus('Thank you, ' + name + '. Your ' + count + (count === 1 ? ' file has' : ' files have') + ' been sent to Sunny. A confirmation email is on its way to ' + email + ' listing what was received. If you do not see it within a few minutes, check your junk folder, then call or text 416-606-5979.', 'ok');
+      statusEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }).catch(function(err){
+      btn.textContent = 'Send documents to Sunny';
+      btn.disabled = false;
+      if (err && err.message === 'too-big') {
+        showStatus('These files add up to more than 20 MB even after resizing photos. Please remove a file or two and send the rest in a second submission.', 'err');
+      } else {
+        showStatus('Something went wrong and your files may not have been sent. Please try again, or email them to quotes@insurewithsunny.ca. You can also call 416-606-5979.', 'err');
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
